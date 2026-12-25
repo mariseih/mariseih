@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm mariseih
 
-<!--
-**mariseih/mariseih** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Things I make for fun, study and everyday life.
 
-Here are some ideas to get you started:
+I like turning small ideas into something I can actually use. Some end up as code, some come out of the 3D printer, and some are a bit of both. Feel free to look around and take whatever is useful to you.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+|---|---|
+| [CYD Time Clock](https://github.com/mariseih/cyd-time-clock) | A small touchscreen time clock for the desk |
+| [Frog Desk Buddy](https://github.com/mariseih/frog-desk-buddy) | A 3D-printed frog that holds the time clock |
+| [Klausurtrainer](https://github.com/mariseih/studium-klausurtrainer) | A quiz website for exam prep, in German ([try it](https://mariseih.github.io/studium-klausurtrainer/)) |
+| [Lernzettel](https://github.com/mariseih/studium-lernzettel) | Print-ready study sheets made from course scripts, in German |
+
+More to come.
+
+---
+
+<p align="center"><em>My projects are designed with the help of Claude (Anthropic).</em></p>
