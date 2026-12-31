@@ -15,6 +15,6 @@ I'm currently studying for a Master's degree in Cyber Security (as of 2026). On 
 ## Studies
 
 - [Klausurtrainer](https://github.com/mariseih/studium-klausurtrainer), a quiz website for exam prep, in German ([try it](https://mariseih.github.io/studium-klausurtrainer/))
-- [Lernzettel](https://github.com/mariseih/studium-lernzettel), print-ready study sheets made from course scripts, in German
+- [Lernzettel](https://github.com/mariseih/studium-lernzettel), print-ready study sheets made from lecture notes, in German
 
 More to come.
